@@ -16,7 +16,7 @@ _____________________________________________________________________
 
 ## **1. Game Overview**
 
-- **Title:** Cube-ige
+- **Title:** Sling-ko
 - **Platform:** PC Standalone
 - **Genre:** Puzzle
 - **Rating:** (E) ESRB
@@ -24,9 +24,9 @@ _____________________________________________________________________
 
 
 ### High Concept
-Cube-ige is a 3D game that aims to take a simple approach to the puzzle game genre, while also a bit more difficulty than what appears on the surface. Players must be quick, but not too quick as speed is not everything.
+Cube-ige is a 3D game that aims to take a simple approach to the puzzle game genre, while also a bit more difficulty than what appears on the surface. Players take aim looking to hit a target using as few shots as possible, being mindful of the obstacles in the way.
 
-*Take control of a cube and reach the goal in this simple puzzle game. Be quick, but be careful.*
+*Launch projectiles towards a goal and attempt to find the correct path. Use as few balls as possible*
 
 _____________________________________________________________________
 
@@ -41,23 +41,23 @@ _____________________________________________________________________
 
 ## **3. Game Objectives** 
 
-The objective of the game is to guide a cube from one side of the map to the other side. The other side of the map contains a hole that the cube must be put into. You must complete this task as quickly as possible.
+The objective of the game is to launch a projectile/ball towards a maze of random objects, with the purpose of finding the correct path through the maze to hit the goal located at the bottom.
 
 ### Sub-Objectives
 
-The player must avoid any obstacles that may prevent them from reaching the end of the map. The player may also need to be careful as to not hit too many obstacles as it will cause the player time. 
+The player must find the proper "angle" at which to launch the ball, while simultaneously trying to use as few balls as possible.  
 
 _____________________________________________________________________
 
 ## **4. The Premise**
 
-Cube-ige is a simple take on puzzle games. The cube must reach the end of the map and enter the hole as quickly as possible while avoiding hurdles along the way. 
+Sling-ko is a combination of a regular slingshot and a PLINKO (hence the name). Though the original game is primary random in terms of where the ball will end up, Sling-ko attempts to return control to the player by allowing the player to "aim" where the ball starts.
 
 ### Game Setting
 
-The game setting takes place on a simple board, which will be littered with obstacles and a single hole/goal at the opposing end. 
+The game setting takes place on a simple 2D screen, with the ball launcher on the left of the screen and the maze and goal at the other end.
 
 ### Player's Role
 
-The player will control the movement of the cube on the flat board, making decisions which way to direct the cube in order to quickly and efficiently reach the end.
+The player is only able to control the trajectory of the ball, leaving the rest to how the maze is laid out and where the ball lands on the maze.
 
